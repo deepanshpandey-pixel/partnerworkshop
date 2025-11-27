@@ -1,0 +1,120 @@
+<script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "AutoRepair",
+    "name": "GoMechanic - Dombivli Smart Workshop",
+    "url": "https://gomechanic.in/stores/car-service-center-in-shanti-nagar-mumbai-G14M",
+    "logo": "https://gomechanic.in/assets/img/advertisepage/new-gomech-logoseo.png",
+    "image": "https://lh3.googleusercontent.com/p/AF1QipNoP_Ddz5zs0qUWvoUEniW0mFQypyiQDh9HraLf=s300",
+    "description": "GoMechanic | GoMechanic - Dombivli Smart Workshop - Your Trusted Car Care Partner.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shanti Nagar, Dombivli East, Dombivli",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "421201",
+      "addressCountry": "India"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 19.2112163,
+      "longitude": 73.0895934
+    },
+    "priceRange": "$$",
+    "telephone": "+91-8398-970970",
+    "hasMap": "https://maps.google.com/maps?cid=11186989886036425239",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "21:00"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-8398-970970",
+      "contactType": "Customer Service"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Periodic Services",
+        "description": "Book Car Service and Repair at best Service Centers and Garages with free pickup and drop",
+        "url": "https://gomechanic.in/mumbai/car-repair/"
+      }, {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "AC Service & Repair",
+        "description": "Book Car AC Service and Repair at best Service Centers and Garages with free pickup and drop",
+        "url": "https://gomechanic.in/mumbai/car-ac-repair/"
+      }, {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Batteries",
+        "description": "Looking for car battery replacement & repair ? GoMechanic offers batteries from brands such as Exide, Amaron and SF Sonic with 30% savings",
+        "url": "https://gomechanic.in/mumbai/car-battery-replacement/"
+      }, {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Tyres & Wheel Care",
+        "description": "Book Wheel Care, Tyre Replacement and Wheel Alignment at Best Service Centers and Garages",
+        "url": "https://gomechanic.in/mumbai/car-tyre-replacement/"
+      }, {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Denting & Painting",
+        "description": "Book Denting and Painting Service at Best Service Centers and Garages with 100% Colour Match Guarantee",
+        "url": "https://gomechanic.in/mumbai/car-dent-paint/"
+      }, {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "Detailing Services",
+        "description": "Looking for Car Detailing Services in {{$metaCity}}? Choose from PPF, Ceramic Coating, Teflon Coating and much more with GoMechanic and enjoy Free Pickup and Drop.",
+        "url": "https://gomechanic.in/mumbai/car-detailing/"
+      }, {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Car Spa & Cleaning",
+        "description": "Book Car Cleaning and Washing at Best Service Centers and Garages near you",
+        "url": "https://gomechanic.in/mumbai/car-cleaning-service/"
+      }, {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "Car Inspections",
+        "description": "Facing Issues With Your Car? Now Avail Top-Notch {{$carBrandModelDetailsWithCar}} Car Inspection Service And Know More About Your Car's Health By Our Experts in {{$metaSubZoneCity}}",
+        "url": "https://gomechanic.in/mumbai/custom-repair/"
+      }, {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "Windshields & Lights",
+        "description": "Need Windshield & Car Door Glass Replacement in {{$metaCity}}? Get High-Quality Front Rear Windshield & Door Glass Replacement Services with Free Pickup & Drop.",
+        "url": "https://gomechanic.in/mumbai/windshield-glass-replacement/"
+      }, {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Suspension & Fitments",
+        "description": "Need {{$carBrandModelDetailsWithCar}} Suspension & Fitments Service in {{$metaSubZoneCity}}? Now, Get The Best-in-Class Car Suspension & Fitments Service by Leading Car Experts",
+        "url": "https://gomechanic.in/mumbai/car-suspension-fitment/"
+      }, {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "Clutch & Body Parts",
+        "description": "Book {{$carBrandModelDetailsWithCar}} Clutch & Bumper Replacement in {{$metaSubZoneCity}} by Experienced Professionals And Get Free Pickup & Drop",
+        "url": "https://gomechanic.in/mumbai/car-lights-replacement/"
+      }, {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "Insurance Claims",
+        "description": "Book Car Insurance Service and Repairs Claims at Best Cashless Workshops",
+        "url": "https://gomechanic.in/mumbai/car-insurance/"
+      }, {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "SOS Service",
+        "description": "Book Car Sos service",
+        "url": "https://gomechanic.in/mumbai/sos-service/"
+      }]
+    }
+  }
+</script>
